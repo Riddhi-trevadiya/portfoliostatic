@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riddhi Trevadiya - Software Developer Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+        }
+        .container-section {
+            padding: 4rem 1rem;
+        }
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        }
+        .btn-primary {
+            background-color: #216e39;
+            color: #c9d1d9;
+            padding: 0.5rem 1rem;
+            border-radius: 0.375rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #2ea043;
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #58a6ff;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117] bg-opacity-90 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto max-w-5xl flex justify-between items-center py-4 px-6">
+            <a href="#" class="text-xl font-bold text-gray-200">Riddhi Trevadiya</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#about" class="nav-link text-gray-400 hover:text-white">About</a>
+                <a href="#skills" class="nav-link text-gray-400 hover:text-white">Skills</a>
+                <a href="#projects" class="nav-link text-gray-400 hover:text-white">Projects</a>
+                <a href="#contact" class="nav-link text-gray-400 hover:text-white">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="container-section text-center bg-[#0d1117]">
+        <div class="flex flex-col items-center max-w-3xl mx-auto">
+            <img src="https://placehold.co/150x150/161b22/c9d1d9?text=RT" alt="Riddhi Trevadiya" class="rounded-full h-36 w-36 mb-6 border-4 border-[#216e39]">
+            <h1 class="text-4xl sm:text-5xl font-bold text-white mb-2">RIDDHI TREVADIYA</h1>
+            <p class="text-xl text-gray-400 mb-6">Software Developer</p>
+            <p class="text-gray-300 text-lg max-w-xl mb-8">
+                A passionate individual who loves building web applications, Coming with the ability to learn and acquire extensive knowledge and experience while effectively performing my duties.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#projects" class="btn-primary flex items-center gap-2">
+                    <i class="fas fa-laptop-code"></i> View Projects
+                </a>
+                <a href="#contact" class="btn-primary flex items-center gap-2">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="container-section bg-[#0d1117] border-t border-b border-gray-700">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">About Me</h2>
+            <div class="card p-8 md:p-12">
+                <p class="text-gray-300 leading-relaxed text-lg mb-6">
+                    I am a motivated and dedicated B.E. in Information Technology Engineering student from Sardar Vallabhbhai Patel Institute of Technology. I am passionate about crafting robust and scalable web applications. My professional journey is driven by a commitment to continuous learning and a knack for quickly adapting to new technologies.
+                </p>
+                <p class="text-gray-300 leading-relaxed text-lg">
+                    I have a strong foundation in full-stack development, with hands-on experience in Node.js, Express.js, and modern front-end frameworks like React. My problem-solving skills, honed by solving over 50 problems on platforms like LeetCode and GFG, allow me to approach challenges with a logical and efficient mindset. I am eager to apply my skills to real-world problems and contribute to a forward-thinking organization.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container-section bg-[#0d1117]">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">Technical Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+                <!-- Skill Card Template -->
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">Java</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">GIT</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">HTML & CSS</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">Figma</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">Bootstrap</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">MySQL</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">React</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">JavaScript</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">Node.js</span>
+                </div>
+                <div class="card flex items-center justify-center p-4">
+                    <span class="text-gray-300 text-lg font-medium">Data Structures</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container-section bg-[#0d1117]">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">My Projects</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1: Word Imposter Game -->
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Word Imposter Game</h3>
+                    <p class="text-gray-400 mb-4">A real-time multiplayer word game built for a hackathon.</p>
+                    <ul class="list-disc list-inside text-gray-300 space-y-2 mb-4">
+                        <li>Developed a real-time multiplayer word game using Node.js, WebSockets, and Express.js.</li>
+                        <li>Implemented a room-based system where players receive words and identify the imposter.</li>
+                        <li>Built during Mecia Hacks Hackathon, showcasing the ability to learn and adapt quickly.</li>
+                    </ul>
+                    <a href="https://github.com/Imposter" target="_blank" class="btn-primary inline-block">
+                        View on GitHub <i class="fab fa-github ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Project 2: Crafted Connection -->
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Crafted Connection - E-commerce Website</h3>
+                    <p class="text-gray-400 mb-4">A full-stack e-commerce site for home decor products.</p>
+                    <ul class="list-disc list-inside text-gray-300 space-y-2 mb-4">
+                        <li>Tech Stack: Node.js, Express.js, SQLite, Sequelize, Vanilla JS, HTML/CSS.</li>
+                        <li>Developed a full-stack e-commerce site using Node.js, Express.js, and SQLite with Sequelize.</li>
+                        <li>Built secure APIs for user authentication, product management, and order processing.</li>
+                        <li>Applied MVC architecture and modular design principles for a scalable and maintainable codebase.</li>
+                    </ul>
+                    <a href="https://github.com/Crafted-connection" target="_blank" class="btn-primary inline-block">
+                        View on GitHub <i class="fab fa-github ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Project 3: Counter App -->
+                <div class="card md:col-span-2">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Counter App (React)</h3>
+                    <p class="text-gray-400 mb-4">A simple application to learn and practice core React concepts.</p>
+                    <ul class="list-disc list-inside text-gray-300 space-y-2 mb-4">
+                        <li>Developed a simple counter application using React to dynamically increase and decrease values.</li>
+                        <li>Implemented functional components and state management with hooks.</li>
+                        <li>Learned core React concepts such as props and component reusability.</li>
+                    </ul>
+                    <a href="#" class="btn-primary inline-block cursor-not-allowed">
+                        Code not available publicly
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container-section bg-[#0d1117] border-t border-gray-700">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-3xl font-bold text-white mb-8">Get In Touch</h2>
+            <p class="text-lg text-gray-300 mb-6">I am currently looking for new opportunities. Feel free to connect!</p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:22it8@svitvasad.ac.in" class="text-gray-300 hover:text-white transition-colors duration-300 flex items-center gap-2">
+                    <i class="fas fa-envelope text-xl"></i>
+                    <span>22it8@svitvasad.ac.in</span>
+                </a>
+                <a href="https://github.com/riddhi-trevadiya" target="_blank" class="text-gray-300 hover:text-white transition-colors duration-300 flex items-center gap-2">
+                    <i class="fab fa-github text-xl"></i>
+                    <span>riddhi-trevadiya</span>
+                </a>
+                <a href="#" target="_blank" class="text-gray-300 hover:text-white transition-colors duration-300 flex items-center gap-2">
+                    <i class="fab fa-linkedin text-xl"></i>
+                    <span>riddhi-trevadiya</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0d1117] text-center py-6 border-t border-gray-700 text-gray-400">
+        <p>Designed and Developed by Riddhi Trevadiya</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
